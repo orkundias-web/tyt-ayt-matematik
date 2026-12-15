@@ -1,0 +1,24 @@
+{
+  "name": "tyt-ayt-matematik",
+  "version": "1.0.0",
+  "description": "TYT AYT Matematik uygulamasi icin Capacitor 6 Android paketleme yapilandirmasi",
+  "private": true,
+  "scripts": {
+    "cap:add:android": "npx cap add android",
+    "sync:android": "npx cap sync android",
+    "open:android": "npx cap open android",
+    "build:apk": "bash ./build-apk.sh",
+    "build:apk:gradle": "npx cap sync android && cd android && ./gradlew assembleDebug",
+    "build:apk:release": "npx cap sync android && cd android && ./gradlew assembleRelease"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/core": "^6.1.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

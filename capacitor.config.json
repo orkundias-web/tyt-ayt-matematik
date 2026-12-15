@@ -1,0 +1,12 @@
+{
+  "appId": "com.yks.tytaytmatematik",
+  "appName": "TYT AYT Matematik",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": false,
+    "backgroundColor": "#F5F7FA"
+  }
+}
